@@ -1,5 +1,5 @@
 Package: go-c8y-cli
-Version: 2.59.0
+Version: 2.59.1
 Architecture: armhf
 Maintainer: Reuben Miller <reuben.d.miller@gmail.com>
 Installed-Size: 36199
@@ -7,10 +7,10 @@ Suggests: jq, git
 Homepage: https://c8y.app
 Priority: optional
 Section: utils
-Filename: pool/main/g/go-c8y-cli/go-c8y-cli_2.59.0_armhf.deb
-Size: 11344656
-SHA256: a2d2d88e6048dd50dd9ff2d8c9bd936eeaff966252930e7e95c6e9f9efc5e7e7
-SHA1: c7509ea933b0b5a6e1c619b55a6a7a738af7fed8
-MD5sum: bb91c190aa200dc7d237bd8c210e8e55
+Filename: pool/main/g/go-c8y-cli/go-c8y-cli_2.59.1_armhf.deb
+Size: 11345160
+SHA256: 2cc424e5aa0c12d6efe1d7589c5d6c4905b101ce6536229275cfdfa84c77baa2
+SHA1: 85c3dc2d9cbab4920d56418b281d2e8eb9c972fd
+MD5sum: b74fc4abe7852c9c402fece455dcd81d
 Description: Cumulocity command line tool
 
