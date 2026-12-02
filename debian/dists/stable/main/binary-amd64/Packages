@@ -1,16 +1,16 @@
 Package: go-c8y-cli
-Version: 2.59.1
+Version: 2.60.0
 Architecture: amd64
 Maintainer: Reuben Miller <reuben.d.miller@gmail.com>
-Installed-Size: 39307
+Installed-Size: 39315
 Suggests: jq, git
 Homepage: https://c8y.app
 Priority: optional
 Section: utils
-Filename: pool/main/g/go-c8y-cli/go-c8y-cli_2.59.1_amd64.deb
-Size: 12111312
-SHA256: e3642bbcdb7b91106deb3b10db11a728438bbbcbcd442fec0c720e964838d3b2
-SHA1: d3981e0a75f03495ebd46cfb91e5ddc2c908720a
-MD5sum: 2f2f915d4c772ade66ee9fbb1cb7f838
+Filename: pool/main/g/go-c8y-cli/go-c8y-cli_2.60.0_amd64.deb
+Size: 12114152
+SHA256: ec5cee09286aa9d20de5f329847101452a4226d757e4f0ec5c02f88baa03af93
+SHA1: a2bbbf03a4167e4c18e4c1a66f27d2915b2e3e6d
+MD5sum: 7671513d9df1761b7775852669576c19
 Description: Cumulocity command line tool
 
